@@ -1,0 +1,11 @@
+# ── Core web framework ────────────────────────────────────────
+flask>=3.0.0
+
+# ── HTTP requests (IP-based location, reverse geocoding) ─────
+requests>=2.31.0
+
+# ── SMS alerts ────────────────────────────────────────────────
+twilio>=8.0.0          # optional: needed only if using SMS
+
+# ── GPS daemon client (Raspberry Pi / Linux) ─────────────────
+# gps>=3.19            # uncomment only on Linux with gpsd installed
